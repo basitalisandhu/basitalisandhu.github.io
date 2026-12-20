@@ -34,7 +34,7 @@ jobs:
       - name: Rebuild and check
         run: python3 build.py --check
       - name: Open or update the sync pull request
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           token: ${{ github.token }}
           branch: sync/repos-data
